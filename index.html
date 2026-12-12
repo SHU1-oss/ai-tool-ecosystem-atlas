@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="国产 AI 工具生态与计算机学科发展图谱：以五层生态结构、工具能力矩阵、学科关联热力图与时间轴，呈现 10 款国产 AI 工具与计算机学科之间的关系。">
+  <title>国产 AI 工具生态与计算机学科发展图谱</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="page-grain" aria-hidden="true"></div>
+  <div class="page-glow glow-a" aria-hidden="true"></div>
+  <div class="page-glow glow-b" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="回到首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32">
+          <circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".45"/>
+          <circle cx="16" cy="16" r="7.5" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".8"/>
+          <circle cx="16" cy="16" r="2.4" fill="currentColor"/>
+          <circle cx="16" cy="3" r="1.6" fill="currentColor"/>
+          <circle cx="28" cy="21" r="1.6" fill="currentColor"/>
+          <circle cx="5" cy="25" r="1.6" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-text">AI 生态图谱<small>ECOSYSTEM ATLAS</small></span>
+    </a>
+    <nav class="nav-links" aria-label="页面导航">
+      <a href="#ecosystem" data-nav="ecosystem">生态全景</a>
+      <a href="#tools" data-nav="tools">工具矩阵</a>
+      <a href="#disciplines" data-nav="disciplines">学科图谱</a>
+      <a href="#timeline" data-nav="timeline">发展时间轴</a>
+      <a href="#method" data-nav="method">数据方法</a>
+    </nav>
+    <div class="nav-right">
+      <span class="nav-badge">赛道七 · 信息可视化</span>
+      <button class="demo-btn" id="demoBtn" type="button">
+        <span class="play-icon" aria-hidden="true"></span>演示模式
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 首屏 ==================== -->
+    <section class="hero" id="top">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-left">
+        <div class="eyebrow reveal">
+          <span class="pulse-dot"></span>
+          “AI 想 AI 创”2026 · 计算机 AI 设计大赛
+        </div>
+        <h1 class="reveal">
+          国产 AI 工具生态<br>
+          <span class="line-two">与<em>计算机学科</em>发展图谱</span>
+        </h1>
+        <p class="lede reveal">
+          不把工具当成孤立的清单，而是放回它所属的算力、模型、平台与学科之中。
+          从 <span class="nowrap">10 款大赛指定工具</span> 出发，观察一条从芯片到课堂、从模型到学科的知识链路。
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#ecosystem">
+            进入图谱
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <button class="btn btn-ghost" id="heroDemoBtn" type="button">
+            <span class="play-icon" aria-hidden="true"></span>播放演示
+          </button>
+        </div>
+        <div class="stat-row reveal">
+          <div class="stat">
+            <b class="num" data-count="42">42</b>
+            <span>生态节点</span>
+          </div>
+          <div class="stat">
+            <b class="num" data-count="10">10</b>
+            <span>指定工具</span>
+          </div>
+          <div class="stat">
+            <b class="num" data-count="8">8</b>
+            <span>学科方向</span>
+          </div>
+          <div class="stat">
+            <b class="num" data-count="20">20</b>
+            <span>关键节点</span>
+          </div>
+        </div>
+        <div class="hero-note reveal">
+          <span>数据整理截至 2026.12</span>
+          <span class="sep"></span>
+          <span>公开资料 + 作者标注</span>
+          <span class="sep"></span>
+          <span>非官方评测</span>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="orbit-wrap">
+          <svg id="heroOrbit" viewBox="0 0 620 620" role="img" aria-label="五层生态轨道示意图"></svg>
+          <div class="orbit-center">
+            <small>指定工具</small>
+            <strong>10</strong>
+            <span>→ 8 个学科方向</span>
+          </div>
+          <div class="orbit-tag tag-compute">算力</div>
+          <div class="orbit-tag tag-model">模型</div>
+          <div class="orbit-tag tag-platform">平台</div>
+          <div class="orbit-tag tag-tool">工具</div>
+          <div class="orbit-tag tag-discipline">学科</div>
+        </div>
+        <div class="orbit-caption">
+          <span class="cap-line"></span>
+          每一圈代表一层生态；节点沿轨道运行，<br>
+          越靠近圆心，越接近算力与模型底座。
+        </div>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        <span>SCROLL</span>
+        <i></i>
+      </div>
+    </section>
+
+    <!-- ==================== 01 生态全景 ==================== -->
+    <section class="section" id="ecosystem">
+      <div class="section-head">
+        <div class="section-no reveal"><span>01</span> / ECOSYSTEM</div>
+        <h2 class="reveal">五层生态，<br>一条从算力到学科的链路</h2>
+        <p class="section-desc reveal">
+          点击任意节点，查看它在生态中的位置与上下游关系。颜色代表层级，连线代表产品归属与学科关联；
+          连线只表达结构关系，不代表商业合作或适配认证。
+        </p>
+      </div>
+
+      <div class="eco-toolbar reveal">
+        <div class="chips" id="layerFilters" role="group" aria-label="按生态层级筛选"></div>
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg>
+          <input id="ecoSearch" type="search" placeholder="搜索节点、厂商或关键词" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+      </div>
+
+      <div class="eco-layout reveal">
+        <div class="eco-canvas-wrap">
+          <svg id="ecoChart" viewBox="0 0 1400 780" role="img"
+               aria-label="国产 AI 工具五层生态图谱，包含算力底座、模型基座、平台服务、应用工具与学科方向"></svg>
+          <div class="eco-legend">
+            <span><i class="lg-line"></i>产品归属 / 学科关联</span>
+            <span><i class="lg-dot"></i>点击查看详情</span>
+            <span class="legend-count" id="ecoCount">42 个节点</span>
+          </div>
+        </div>
+        <aside class="detail-panel" id="ecoDetail" aria-live="polite">
+          <div class="detail-empty">
+            <div class="detail-cross" aria-hidden="true"></div>
+            <h3>从一个节点开始</h3>
+            <p>选择左侧图谱中的任意工具、模型或学科，这里会展开它的基本信息、生态位置与关联路径。</p>
+            <div class="mini-stats">
+              <div><b>42</b><span>节点</span></div>
+              <div><b>41</b><span>关联</span></div>
+              <div><b>5</b><span>层级</span></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== 02 工具矩阵 ==================== -->
+    <section class="section section-alt" id="tools">
+      <div class="section-head">
+        <div class="section-no reveal"><span>02</span> / TOOL MATRIX</div>
+        <h2 class="reveal">十款工具，<br>六种能力的错位竞争</h2>
+        <p class="section-desc reveal">
+          六维评分为 0—5 的相对值，由作者依据公开功能与试用体验标注，用于比较能力结构，
+          不是权威榜单。点击卡片，查看能力雷达与学科关联。
+        </p>
+      </div>
+
+      <div class="tool-grid reveal" id="toolGrid"></div>
+
+      <div class="tool-detail reveal" id="toolDetail">
+        <div class="radar-wrap">
+          <div class="chart-title">
+            <span>能力雷达</span>
+            <em>CAPABILITY RADAR · 0—5</em>
+          </div>
+          <svg id="radarChart" viewBox="0 0 520 440" role="img" aria-label="所选工具的六维能力雷达图"></svg>
+        </div>
+        <div class="tool-info" id="toolInfo" aria-live="polite"></div>
+      </div>
+
+      <div class="matrix-note">
+        <span class="note-mark">!</span>
+        评分方法：先按公开功能清单确定能力是否存在，再结合同题试用比较相对强弱；同一分数不代表完全等价的体验。
+      </div>
+    </section>
+
+    <!-- ==================== 03 学科图谱 ==================== -->
+    <section class="section" id="disciplines">
+      <div class="section-head">
+        <div class="section-no reveal"><span>03</span> / DISCIPLINE MAP</div>
+        <h2 class="reveal">工具越强，<br>学科问题越清晰</h2>
+        <p class="section-desc reveal">
+          横轴是计算机学科的八个方向，纵轴是十款指定工具。颜色越深，表示该工具与学科问题的关联越强；
+          点击单元格或学科，查看关联解释。
+        </p>
+      </div>
+
+      <div class="disc-layout reveal">
+        <div class="matrix-panel" id="matrixPanel">
+          <div class="matrix-head">
+            <span>工具 × 学科关联矩阵</span>
+            <span class="matrix-scale">
+              弱 <i class="scale-bar"></i> 强
+            </span>
+          </div>
+          <div class="matrix-scroll" id="matrixScroll"></div>
+          <div class="matrix-foot">
+            关联度 ≥4 的关系同时绘制在生态图中；0 表示在该学科语境下关联较弱，而非工具无价值。
+          </div>
+        </div>
+        <aside class="disc-aside" id="discDetail" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <!-- ==================== 04 时间轴 ==================== -->
+    <section class="section section-alt" id="timeline">
+      <div class="section-head">
+        <div class="section-no reveal"><span>04</span> / TIMELINE</div>
+        <h2 class="reveal">从单点发布，<br>到生态协同</h2>
+        <p class="section-desc reveal">
+          选取 2019—2026 年间可公开核实的代表性节点。时间轴不是完整编年史，而是观察
+          “算力—模型—工具—开源”节奏的一条切片。
+        </p>
+      </div>
+
+      <div class="timeline-legend reveal">
+        <span><i style="--c:#FFB454"></i>算力</span>
+        <span><i style="--c:#7C8CFF"></i>模型</span>
+        <span><i style="--c:#35E0C8"></i>工具</span>
+        <span><i style="--c:#57C7FF"></i>平台 / 开源</span>
+        <span class="drag-hint">按住拖动 · 或使用触控板横向滚动</span>
+      </div>
+      <div class="timeline-wrap reveal">
+        <div class="timeline-track" id="timelineTrack"></div>
+      </div>
+      <div class="timeline-caption">
+        <span>2019</span>
+        <span class="cap-arrow">→</span>
+        <span>2026</span>
+        <em>技术节奏在加快，但学科能力的形成仍然缓慢。</em>
+      </div>
+    </section>
+
+    <!-- ==================== 05 数据方法 ==================== -->
+    <section class="section" id="method">
+      <div class="section-head">
+        <div class="section-no reveal"><span>05</span> / METHOD &amp; SOURCES</div>
+        <h2 class="reveal">把判断的依据，<br>也放在图上</h2>
+        <p class="section-desc reveal">
+          信息可视化不只展示结论，也要展示结论是如何被构造的。以下说明分层框架、评分口径、
+          数据来源与局限。
+        </p>
+      </div>
+
+      <div class="method-grid reveal">
+        <div class="method-col">
+          <h3 class="col-title"><span>01</span>方法与口径</h3>
+          <div class="method-list" id="methodList"></div>
+        </div>
+        <div class="method-col">
+          <h3 class="col-title"><span>02</span>数据来源</h3>
+          <div class="source-list" id="sourceList"></div>
+        </div>
+      </div>
+
+      <div class="disclaimer reveal">
+        <div class="quote-mark">“</div>
+        <p>评分是观点，不是事实；来源是路径，不是装饰。</p>
+        <span>所有能力分与关联度均为作者标注，可随产品迭代与使用场景变化而调整。</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32">
+            <circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".45"/>
+            <circle cx="16" cy="16" r="7.5" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".8"/>
+            <circle cx="16" cy="16" r="2.4" fill="currentColor"/>
+          </svg>
+        </span>
+        <div>
+          <strong>国产 AI 工具生态与计算机学科发展图谱</strong>
+          <p>“AI 想 AI 创”2026 年计算机 AI 设计大赛 · 赛道七 AI 信息可视化设计</p>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <div><span>作品类型</span><b>交互信息设计 / 数据可视化</b></div>
+        <div><span>数据整理</span><b>2026 年 12 月</b></div>
+        <div><span>技术栈</span><b>HTML / CSS / 原生 JavaScript / SVG</b></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>本作品仅用于教学与竞赛展示 · 数据来源详见“数据方法”</span>
+      <span class="footer-coord">30.9°N · 112.9°E</span>
+    </div>
+  </footer>
+
+  <div class="tooltip" id="tooltip" role="tooltip" aria-hidden="true"></div>
+
+  <div class="demo-hud" id="demoHud" aria-hidden="true">
+    <span class="demo-label">演示中</span>
+    <span class="demo-scene" id="demoScene">01 / 06</span>
+    <button id="demoExit" type="button">退出</button>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
